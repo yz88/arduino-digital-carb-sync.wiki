@@ -31,6 +31,12 @@ maps to Arduino analog pins 0 to 5. Pins 6 & 7 are only accessible on the Arduin
     PINC - The Port C Input Pins Register - read only
 
 ### PORTC data register
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
+
 |(high bit)|                                                    (low bit)|
 |bit       7       6        5        4        3        2        1        0|
          ------------------------------------------------------------------------
