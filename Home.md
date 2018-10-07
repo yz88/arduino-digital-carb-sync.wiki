@@ -59,7 +59,8 @@ DDRC is the direction register for Port C (Arduino analog pins 0-5). The bits in
     DDRC = B00000000;  // sets Arduino analog pins 0 to 5 as inputs (0)
     DDRC = B00111111;  // sets Arduino analog pins 0 to 5 as outputs (1)
 
-PORTC is the register for the state of the outputs. For example;
+PORTC is the register for the state of the outputs. For example:
+
     PORTC = B00101000; // sets analog pins 5,3 HIGH
 
 You will only see 5 volts on these pins however if the pins have been set as outputs using the DDRC register or with pinMode().
